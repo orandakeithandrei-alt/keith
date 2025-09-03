@@ -1,0 +1,33 @@
+{
+  "name": "online-rps",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "build": "echo \"No build step\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orandakeithandrei-alt/keith.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/orandakeithandrei-alt/keith/issues"
+  },
+  "homepage": "https://github.com/orandakeithandrei-alt/keith#readme",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1",
+    "uuid": "^11.1.0"
+  }
+}
